@@ -86,9 +86,64 @@ int internalnode(Node* root) {
     return 1 + internalnode(root->left) + internalnode(root->right);
 }
 
+
+// 1. Count Leaf Nodes
+int leafcount(Node *p) {
+    if(p == NULL)
+        return 0;
+
+    if(p->left == NULL && p->right == NULL)
+        return 1;
+
+    return leafcount(p->left) + leafcount(p->right);
+}
+
+
+// 2. Count Internal Nodes
+int internalnode_count(Node *p) {
+    if(p == NULL)
+        return 0;
+
+    if(p->left != NULL || p->right != NULL)
+        return 1 + internalnode_count(p->left)
+                 + internalnode_count(p->right);
+
+    return 0;
+}
+
+
+// 3. Count Nodes Having Exactly One Child
+int onechild(Node *p) {
+    if(p == NULL)
+        return 0;
+
+    int count = 0;
+
+    if((p->left != NULL && p->right == NULL) ||
+       (p->left == NULL && p->right != NULL))
+        count = 1;
+
+    return count + onechild(p->left) + onechild(p->right);
+}
+
+
+// 4. Count Nodes Having Two Children
+int twochild(Node *p) {
+    if(p == NULL)
+        return 0;
+
+    int count = 0;
+
+    if(p->left != NULL && p->right != NULL)
+        count = 1;
+
+    return count + twochild(p->left) + twochild(p->right);
+}
 int main() {
     cout << "Enter the root : ";
     Node* root = create();
+
+    cout << "Output are : \n";
 
     cout << "Preorder: ";
     preorder(root);
@@ -104,6 +159,14 @@ int main() {
     cout << "\nLeaf Nodes: " << leafnode(root);
 
     cout << "\nInternal Nodes: " << internalnode(root);
+
+    cout << "Leaf Nodes: " << leafcount(root) << endl;
+
+    cout << "Internal Nodes: " << internalnode_count(root) << endl;
+
+    cout << "One Child Nodes: " << onechild(root) << endl;
+
+    cout << "Two Child Nodes: " << twochild(root) << endl;
 
     return 0;
 }
