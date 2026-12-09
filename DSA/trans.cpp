@@ -143,8 +143,6 @@ int main() {
     cout << "Enter the root : ";
     Node* root = create();
 
-    cout << "Output are : \n";
-
     cout << "Preorder: ";
     preorder(root);
 
