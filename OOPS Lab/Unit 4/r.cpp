@@ -1,4 +1,7 @@
-	#include <iostream>	using namespace std;		
+	
+     //
+    
+    #include <iostream>	using namespace std;		
     class Person{	 
          private:	  
          int age;	 
@@ -94,11 +97,41 @@ class lecture : public Course{
 };
 
 
-
 int main() {
    lab a; lecture b ;
    a.credit = 3;
   
   cout<< a.hours() << " " << b.hours();
+  return 0;
+};
+
+
+
+// has -a not is - a 
+
+#include <iostream>
+using namespace std;
+
+class Battery{
+  int charge;
+  public:
+  Battery(int c): charge(c){}
+  int level(){return charge;}
+  };
+  
+class laptop{
+  Battery battery;
+  public : 
+  laptop(int c): battery(c){}
+  int level(){return battery.level();}
+};
+
+
+
+
+int main() {
+  laptop l(85);
+  
+  cout<< l.level();
   return 0;
 };
