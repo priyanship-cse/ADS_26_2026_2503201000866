@@ -25,7 +25,7 @@ int main() {
     // Component 1
     adj[0].push_back(1);
     adj[1].push_back(0);
-    adj[1].push_back(9);
+    adj[1].push_back(5);
     adj[2].push_back(1);
 
     // Component 2
