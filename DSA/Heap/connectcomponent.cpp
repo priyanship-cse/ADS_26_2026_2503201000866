@@ -25,7 +25,7 @@ int main() {
     // Component 1
     adj[0].push_back(1);
     adj[1].push_back(0);
-    adj[1].push_back(2);
+    adj[1].push_back(9);
     adj[2].push_back(1);
 
     // Component 2
@@ -34,7 +34,7 @@ int main() {
 
     // Component 3
     adj[5].push_back(6);
-    adj[6].push_back(5);
+    adj[6].push_back(2);
 
     bool visited[7] = {false};
     int count = 0;
