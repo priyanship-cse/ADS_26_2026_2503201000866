@@ -34,7 +34,7 @@ int main() {
 
     adj[0].push_back(1);
     adj[0].push_back(2);
-    adj[1].push_back(3);
+    adj[1].push_back(6);
     adj[1].push_back(8);
 
     bool visited[5] = {false};
