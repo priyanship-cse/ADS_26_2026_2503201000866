@@ -30,7 +30,7 @@ int main() {
 
     // Component 2
     adj[3].push_back(4);
-    adj[4].push_back(3);
+    adj[4].push_back(7);
 
     // Component 3
     adj[5].push_back(6);
