@@ -18,12 +18,12 @@ void DFS(int node, vector<int> adj[], bool visited[]) {
 }
 
 int main() {
-    int V = 7;
+    int V = 6;
 
     vector<int> adj[V];
 
     // Component 1
-    adj[0].push_back(1);
+   
     adj[1].push_back(0);
     adj[1].push_back(5);
     adj[2].push_back(1);
