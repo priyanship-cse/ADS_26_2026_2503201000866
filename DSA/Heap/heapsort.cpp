@@ -34,7 +34,7 @@ void heapSort(int arr[], int n) {
 }
 
 int main() {
-    int arr[] = {50, 30, 70, 20, 60};
+    int arr[] = {50, 30, 90,60,77};
     int n = 5;
 
     heapSort(arr, n);
