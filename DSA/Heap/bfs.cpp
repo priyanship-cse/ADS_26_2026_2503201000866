@@ -28,7 +28,7 @@ void BFS(int start, vector<int> adj[], bool visited[]) {
 }
 
 int main() {
-    int V = 5;
+    int V = 6;
 
     vector<int> adj[V];
 
@@ -36,6 +36,7 @@ int main() {
     adj[0].push_back(3);
     adj[1].push_back(6);
     adj[1].push_back(8);
+    adj[1].push_back(9);
 
     bool visited[5] = {false};
 
