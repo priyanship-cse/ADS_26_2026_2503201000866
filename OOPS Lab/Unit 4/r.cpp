@@ -135,3 +135,36 @@ int main() {
   cout<< l.level();
   return 0;
 };
+
+
+// private sate throught interfrance 
+#include <iostream>
+using namespace std;
+
+class account{
+  int balance = 100;
+  protected:
+  int bonus = 10;
+  public:
+  
+  int getb(){return balance;}
+  };
+  
+class saving : public account{
+ 
+  public : 
+ 
+  int total(){return getb()+bonus;}
+};
+
+
+
+
+int main() {
+  saving s;
+  
+  cout<< s.total();
+  return 0;
+};
+
+//
